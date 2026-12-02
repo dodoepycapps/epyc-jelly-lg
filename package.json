@@ -1,0 +1,13 @@
+{
+	"name": "epyc-jelly-lg",
+	"version": "0.1.0",
+	"private": true,
+	"license": "GPL-2.0-only",
+	"description": "EPYC Jelly, a Jellyfin client, for LG webOS TVs",
+	"scripts": {
+		"build": "node tools/build.js",
+		"serve": "node tools/serve.js",
+		"package": "node tools/build.js && ares-package --no-minify build/app -o build/ipk"
+	},
+	"devDependencies": { "@webos-tools/cli": "3.2.6", "esbuild": "0.28.2" }
+}

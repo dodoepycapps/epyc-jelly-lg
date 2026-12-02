@@ -1,0 +1,13 @@
+{
+	"id": "app.epyc.jelly",
+	"version": "0.1.0",
+	"vendor": "Dodo Epyc Apps",
+	"type": "web",
+	"main": "index.html",
+	"title": "EPYC Jelly",
+	"icon": "icon80.png",
+	"largeIcon": "icon130.png",
+	"bgColor": "#07080A",
+	"resolution": "1920x1080",
+	"disableBackHistoryAPI": true
+}
