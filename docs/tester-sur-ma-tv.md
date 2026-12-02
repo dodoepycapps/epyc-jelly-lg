@@ -6,7 +6,7 @@ L'app n'est pas dans le magasin LG : on l'installe depuis un ordinateur avec le 
 Il te faut :
 
 - la TV et un ordinateur **sur le même réseau** ;
-- le fichier `app.epyc.jelly_0.1.1_all.ipk` ;
+- le fichier `app.epyc.jelly_0.2.0_all.ipk` ;
 - ton propre compte développeur LG (gratuit) ; personne d'autre n'a besoin de ton mot de passe ;
 - l'adresse de ton serveur Jellyfin.
 
@@ -62,7 +62,7 @@ ares-novacom --device matv --getkey
 Dans le dossier où se trouve le fichier :
 
 ```
-ares-install --device matv app.epyc.jelly_0.1.1_all.ipk
+ares-install --device matv app.epyc.jelly_0.2.0_all.ipk
 ```
 
 ```
@@ -84,7 +84,7 @@ Pas de mot de passe à taper sur la TV.
 Note la réponse, et ce que tu vois si ça ne marche pas (une photo de l'écran suffit).
 
 - [ ] L'app s'ouvre ; les flèches et le pointeur de la télécommande marchent partout.
-- [ ] La touche **Retour** revient en arrière, et demande confirmation sur l'accueil.
+- [ ] La touche **Retour** revient en arrière, et quitte vers l'accueil de la TV depuis l'accueil de l'app.
 - [ ] Un film 1080p H.264 ; un film 4K HDR10 ; un film Dolby Vision (la TV affiche-t-elle le logo HDR / Dolby Vision ?).
 - [ ] Un film avec son Dolby Digital ou Dolby Digital Plus ; un film DTS ou TrueHD (le serveur doit convertir).
 - [ ] Changer de piste audio pendant un film. Le son et l'image restent-ils en phase ?

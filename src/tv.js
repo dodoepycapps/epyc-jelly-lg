@@ -38,11 +38,8 @@ export async function detectTv() {
 		tv.model = info.modelName ? 'LG ' + info.modelName : null;
 		if (String(info.UHD) === 'false') tv.uhd = false;
 	}
-	const config = await luna('luna://com.webos.service.config/getConfigs', { configNames: ['tv.model.*', 'tv.config.*', 'tv.conti.*'] });
-	const values = (config && config.configs) || {};
-	const told = Object.keys(values).filter(key => /support.*dolby.*hdr/i.test(key)).map(key => values[key]);
-	// Every OLED of the 2021 range has Dolby Vision
-	tv.dolbyVision = told.length ? told.some(v => v === true || v === 'true') : /OLED/i.test(tv.model || '');
+	// Every OLED of the 2021 range and later has Dolby Vision; the other models keep the careful default
+	tv.dolbyVision = /OLED/i.test(tv.model || '');
 }
 
 export function leaveApp() {

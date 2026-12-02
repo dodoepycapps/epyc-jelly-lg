@@ -3,7 +3,7 @@ import { t, clock } from '../i18n.js';
 import * as api from '../api.js';
 import * as nav from '../nav.js';
 import * as f from '../format.js';
-import { pill, wide, poster, shelf, backdrop, facts, badgeRow, choose } from '../ui.js';
+import { pill, wide, poster, shelf, backdrop, facts, badgeRow } from '../ui.js';
 import { open, menu, supported, actions } from '../open.js';
 import { gridScreen, searchScreen } from './grid.js';
 import { profileScreen } from './profile.js';
@@ -47,7 +47,7 @@ export function homeScreen() {
 	const back = backdrop();
 	const bar = h('div'), top = h('div', { class: 'hero' }), rows = h('div', { class: 'shelves', 'data-scroll': '1' });
 	const screen = { el: nav.screenEl('home', back.el, bar, top, rows) };
-	let highlighted = null, signature = null, loading = false, leaving = false;
+	let highlighted = null, signature = null, loading = false;
 
 	function highlight(it) {
 		if (highlighted === it) return;
@@ -96,15 +96,8 @@ export function homeScreen() {
 	}
 	screen.shown = load;
 	screen.refresh = load;
-	// A stray press on Back does not leave the app
-	screen.back = () => {
-		if (leaving) return;
-		leaving = true;
-		choose(t('leave_epyc_jelly'), [
-			{ label: t('stay'), icon: 'home', click() {} },
-			{ label: t('leave'), icon: 'exit', click: () => actions.leave() },
-		], { subtitle: t('you_will_go_back_to_the_tv_s_home_screen'), closed() { leaving = false; } });
-	};
+	// A rule of the LG store: Back on the first screen goes straight to the home of the TV
+	screen.back = () => actions.leave();
 	fill(rows, h('div', { class: 'shelf' }, h('div', { class: 'cards' }, [1, 2, 3, 4].map(() => h('div', { class: 'card wide' }, h('div', { class: 'art' }))))));
 	return screen;
 }

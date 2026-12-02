@@ -1,0 +1,12 @@
+# Publier sur le LG Content Store
+
+Rien n'est envoyé sans l'accord du propriétaire. Les étapes marquées « Toi » ne peuvent être faites que par lui.
+
+1. Finir `auto-controle.md`, en particulier chez quelqu'un qui a une B1 ou une C1.
+2. Toi : créer le compte vendeur sur http://seller.lgappstv.com (distinct du compte développeur), choisir particulier ou entreprise, accepter les conditions. Vérifier à ce moment coût, documents, pays et limite d'âge : les pages publiques de LG ne les donnent pas.
+3. Toi : préparer un accès pour les testeurs de LG, avec un compte limité (jamais administrateur), disponible jour et nuit pendant l'examen. Le donner dans Seller Lounge seulement.
+4. Télécharger les modèles « UX scenario » et « self checklist », y recopier `ux-scenario.md` et les résultats réels.
+5. Rendre public le code source (GPL version 2) au plus tard le jour de la mise en ligne, et ajuster l'adresse affichée dans « À propos » si c'est un autre dépôt que celui d'Android.
+6. Adapter la page de confidentialité : sur LG, les réglages restent sur la TV (pas de copie sur le serveur), pas de Google Cast, pas de GitHub.
+7. Toi : envoyer l'IPK, la fiche (`fiche-lg.md`) et les images. LG demande aussi des icônes dont la taille est indiquée dans Seller Lounge.
+8. LG contrôle (fonctions, contenu), accepte ou renvoie une liste de corrections. Chaque mise à jour est examinée.

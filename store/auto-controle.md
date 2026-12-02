@@ -1,0 +1,35 @@
+# Préparation de la liste de contrôle LG
+
+LG exige des **résultats réels** dans son fichier (à télécharger sur https://webostv.developer.lge.com/distribute/app-self-checklist). Ce tableau dit ce qui a été constaté, et ce qui reste à essayer à la main. Ne rien déclarer « OK » avant.
+
+| Point | État | Où |
+| --- | --- | --- |
+| Flèches, OK, Retour | Vu | Navigateur ; touches simulées sur OLED42C5 (webOS 25) |
+| Retour sur l'accueil → accueil de la TV | L'appel système part bien | OLED42C5 |
+| Effet de sélection sur chaque élément | Vu sur les écrans ouverts | OLED42C5 |
+| 1920x1080 | Vu | OLED42C5, simulateur webOS 6 |
+| Texte d'au moins 20 px | Vu (22 px au minimum) | Code |
+| Boutons d'au moins 75x75 px (conseil) | Non pour les lettres de la grille (64x27) | Code |
+| Quatre langues | Vu | OLED42C5 |
+| Connexion rapide | Vu | OLED42C5, simulateur |
+| Lecture directe, image et son | Vu | OLED42C5 |
+| Conversion HLS, saut | Vu (attente due au serveur de démo) | OLED42C5 |
+| Changement de piste audio | Vu | OLED42C5 |
+| Sous-titres texte | Vu | OLED42C5 |
+| Pointeur Magic Remote partout | **À essayer** | |
+| Clavier de la TV | **À essayer** | |
+| Accueil pendant un film, puis retour | **À essayer** | |
+| Réseau coupé pendant l'usage | **À essayer** | |
+| Serveur éteint, mauvaise adresse | **À essayer** | |
+| 4K HDR10, Dolby Vision, DTS, PGS | **À essayer** | |
+| Photos, diaporama | **À essayer** | |
+| TV webOS 6 (B1, C1) | **À essayer** | |
+| Veille puis réveil | **À essayer** | |
+
+## Secrets dans le code
+
+LG signale les mots comme « password » ou « token ». Ici ce sont le champ de saisie du mot de passe (jamais gardé) et le jeton que le serveur de l'utilisateur délivre (gardé sur la TV). Aucune valeur n'est écrite dans le code.
+
+## Droits système (ACG)
+
+`systemconfig.query`, pour lire le modèle de la TV et s'il est UHD. Rien d'autre.
