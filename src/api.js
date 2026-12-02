@@ -144,8 +144,8 @@ export const setPlayed = (id, on) => request(on ? 'POST' : 'DELETE', '/UserPlaye
 
 export const playbackInfo = (id, body) => request('POST', '/Items/' + id + '/PlaybackInfo', null, Object.assign({ UserId: uid() }, body));
 // keepalive: these also go out while the app is being closed
-export const report = (what, body) => request('POST', '/Sessions/Playing' + what, null, body, { keepalive: true }).catch(() => {});
-export const stopEncoding = playSessionId => request('DELETE', '/Videos/ActiveEncodings', { deviceId: deviceId(), playSessionId }, undefined, { keepalive: true }).catch(() => {});
+export const report = (what, body) => request('POST', '/Sessions/Playing' + what, null, body, { keepalive: tv.keepalive }).catch(() => {});
+export const stopEncoding = playSessionId => request('DELETE', '/Videos/ActiveEncodings', { deviceId: deviceId(), playSessionId }, undefined, { keepalive: tv.keepalive }).catch(() => {});
 /** Address of a file given by the server, with the key of the account for the media player of the TV. */
 export function mediaUrl(path) {
 	const full = /^https?:/i.test(path) ? path : state.session.server + path;

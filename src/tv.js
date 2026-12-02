@@ -6,6 +6,8 @@ export const tv = {
 	webos: /web0s/i.test(ua),
 	/** Generation of webOS deduced from its browser engine: 6 is 2021 (B1, C1), then 22, 23… */
 	version: chrome >= 120 ? 25 : chrome >= 108 ? 24 : chrome >= 94 ? 23 : chrome >= 87 ? 22 : chrome >= 79 ? 6 : 5,
+	/** Chromium 79 refuses a keepalive request to another host: it fails before being sent. */
+	keepalive: chrome >= 81,
 	model: null,
 	dolbyVision: false,
 	uhd: true,

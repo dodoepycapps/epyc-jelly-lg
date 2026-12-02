@@ -6,7 +6,7 @@ L'app n'est pas dans le magasin LG : on l'installe depuis un ordinateur avec le 
 Il te faut :
 
 - la TV et un ordinateur **sur le même réseau** ;
-- le fichier `app.epyc.jelly_0.1.0_all.ipk` ;
+- le fichier `app.epyc.jelly_0.1.1_all.ipk` ;
 - ton propre compte développeur LG (gratuit) ; personne d'autre n'a besoin de ton mot de passe ;
 - l'adresse de ton serveur Jellyfin.
 
@@ -62,7 +62,7 @@ ares-novacom --device matv --getkey
 Dans le dossier où se trouve le fichier :
 
 ```
-ares-install --device matv app.epyc.jelly_0.1.0_all.ipk
+ares-install --device matv app.epyc.jelly_0.1.1_all.ipk
 ```
 
 ```
