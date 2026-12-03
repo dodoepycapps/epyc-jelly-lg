@@ -24,7 +24,7 @@ Sur <https://webostv.developer.lge.com>, choisis « Sign in », puis crée un co
 
 ## 3. Préparer l'ordinateur
 
-1. Installe **Node.js** depuis <https://nodejs.org>. LG recommande une version 14.15 à 16.20 ; l'outil a aussi fonctionné chez nous avec une version plus récente pour fabriquer le fichier.
+1. Installe **Node.js** depuis <https://nodejs.org>. L'outil de LG demande Node 20 ou plus récent.
 2. Ouvre un terminal (PowerShell sous Windows) et installe l'outil de LG :
 
 ```
