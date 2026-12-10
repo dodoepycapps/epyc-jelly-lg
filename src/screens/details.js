@@ -9,6 +9,7 @@ import { pill, poster, shelf, backdrop, facts, badgeRow, line, loader, choose, n
 import { open, menu, play } from '../open.js';
 import { gridScreen } from './grid.js';
 import { hero } from './home.js';
+import { available, openTrailer } from '../trailers.js';
 
 export function detailsScreen(id) {
 	const back = backdrop();
@@ -17,7 +18,7 @@ export function detailsScreen(id) {
 	const page = h('div', { class: 'page', 'data-scroll': '1' });
 	const waiting = h('div', { class: 'centre' }, loader());
 	const screen = { el: nav.screenEl('', back.el, page, waiting) };
-	let it = null, next = null, trailer = null, seasons = [], episodes = [], season = null, round = 0;
+	let it = null, next = null, trailer = null, youtube = null, seasons = [], episodes = [], season = null, round = 0;
 	const isSeries = () => it.Type === 'Series';
 	const seriesId = () => (isSeries() ? it.Id : it.Type === 'Episode' ? it.SeriesId : null);
 	// What the main button plays: the episode to watch next for a show, the title itself otherwise
@@ -50,6 +51,7 @@ export function detailsScreen(id) {
 				what && pill(f.join([resumable ? t('resume') : t('play_2'), isSeries() && f.episodeCode(what)], ' '), { key: 'play', icon: 'play', prominent: true, auto: true, click: () => play(what) }),
 				resumable && pill(t('from_the_beginning'), { key: 'restart', icon: 'replay', click: () => play(what, true) }),
 				trailer && pill(t('trailer'), { key: 'trailer', icon: 'movie', click: () => play(trailer, true) }),
+				!trailer && youtube && pill(t('trailer'), { key: 'trailer', icon: 'movie', click: () => openTrailer(youtube).then(ok => ok || notice(t('no_app_for_trailer'))) }),
 				pill(data.Played ? t('watched') : t('mark_watched'), { key: 'played', icon: 'check', prominent: data.Played, click: () => toggle(api.setPlayed, 'Played') }),
 				pill('', { key: 'favorite', icon: data.IsFavorite ? 'heart' : 'heartline', prominent: data.IsFavorite, click: () => toggle(api.setFavorite, 'IsFavorite') }),
 				f.streams(what || it).length > 0 && pill('', { key: 'technical', icon: 'info', click: () => technical(what || it) })),
@@ -121,6 +123,12 @@ export function detailsScreen(id) {
 				api.trailers(id).then(found => {
 					trailer = found[0];
 					if (trailer) drawHead();
+				}, () => {});
+				// No trailer file on the server: an online one, or the one of its show for an episode
+				const online = it.Type === 'Episode' && it.SeriesId ? api.item(it.SeriesId) : Promise.resolve(it);
+				online.then(available).then(found => {
+					youtube = found;
+					if (youtube && !trailer) drawHead();
 				}, () => {});
 			}
 			if (nav.current() === screen && !list.querySelector('.focused')) back.show(api.img.backdrop(it));

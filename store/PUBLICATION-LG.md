@@ -6,7 +6,7 @@ Rien n'est envoyé sans l'accord du propriétaire. Les étapes marquées « Toi 
 2. Toi : créer le compte vendeur sur http://seller.lgappstv.com (distinct du compte développeur), choisir particulier ou entreprise, accepter les conditions. Vérifier à ce moment coût, documents, pays et limite d'âge : les pages publiques de LG ne les donnent pas.
 3. Toi : préparer un accès pour les testeurs de LG, avec un compte limité (jamais administrateur), disponible jour et nuit pendant l'examen. Le donner dans Seller Lounge seulement.
 4. Télécharger les modèles « UX scenario » et « self checklist », y recopier `ux-scenario.md` et les résultats réels.
-5. Rendre public le code source (GPL version 2) au plus tard le jour de la mise en ligne, et ajuster l'adresse affichée dans « À propos » si c'est un autre dépôt que celui d'Android.
-6. Adapter la page de confidentialité : sur LG, les réglages restent sur la TV (pas de copie sur le serveur), pas de Google Cast, pas de GitHub.
+5. Rendre public le code source (GPL version 2) au plus tard le jour de l'envoi : dépôt `DarKWooodY/epyc-jelly-lg`, déjà affiché dans « À propos ».
+6. Politique de confidentialité propre à LG : `PRIVACY.md` (4 langues), en ligne avec le dépôt à https://github.com/DarKWooodY/epyc-jelly-lg/blob/main/PRIVACY.md. C'est l'adresse à donner dans Seller Lounge.
 7. Toi : envoyer l'IPK, la fiche (`fiche-lg.md`) et les images. LG demande aussi des icônes dont la taille est indiquée dans Seller Lounge.
 8. LG contrôle (fonctions, contenu), accepte ou renvoie une liste de corrections. Chaque mise à jour est examinée.

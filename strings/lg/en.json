@@ -1,0 +1,4 @@
+{
+	"about_privacy": "The app collects nothing for its maker: no ads, no trackers, no analytics. It talks to the Jellyfin server you choose, and asks YouTube whether an online trailer still exists. Your sign-in and settings stay on this TV. Full policy:",
+	"no_app_for_trailer": "No app on this TV can play the trailer (YouTube is needed)"
+}

@@ -492,5 +492,6 @@
 	"refresh_now": "Actualiser",
 	"refresh_now_detail": "Nouveaux titres, avancement sur un autre appareil",
 	"refresh_action": "Maintenant",
-	"refreshing": "Actualisation…"
+	"refreshing": "Actualisation…",
+	"no_app_for_trailer": "Aucune app de cet appareil ne peut lire la bande-annonce (YouTube est nécessaire)"
 }

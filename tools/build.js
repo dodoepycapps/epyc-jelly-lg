@@ -16,7 +16,9 @@ const walk = dir => fs.readdirSync(dir).forEach(name => {
 walk(path.join(root, 'src'));
 const strings = {};
 for (const lang of ['en', 'fr', 'es', 'de']) {
-	const all = JSON.parse(fs.readFileSync(path.join(root, 'strings', lang + '.json'), 'utf8'));
+	// strings/lg/ holds the texts that say something else on a TV than on Android; they win over the imported ones
+	const all = Object.assign(JSON.parse(fs.readFileSync(path.join(root, 'strings', lang + '.json'), 'utf8')),
+		JSON.parse(fs.readFileSync(path.join(root, 'strings', 'lg', lang + '.json'), 'utf8')));
 	strings[lang] = {};
 	used.forEach(key => {
 		if (all[key] === undefined) throw new Error('text ' + key + ' missing in ' + lang);

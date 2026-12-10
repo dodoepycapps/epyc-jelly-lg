@@ -1,6 +1,6 @@
 {
 	"id": "app.epyc.jelly",
-	"version": "0.2.0",
+	"version": "0.3.0",
 	"vendor": "Dodo Epyc Apps",
 	"type": "web",
 	"main": "index.html",
@@ -10,5 +10,5 @@
 	"bgColor": "#07080A",
 	"resolution": "1920x1080",
 	"disableBackHistoryAPI": true,
-	"requiredACG": ["systemconfig.query"]
+	"requiredACG": ["systemconfig.query", "application.launcher"]
 }

@@ -493,5 +493,6 @@
 	"refresh_now": "Refresh",
 	"refresh_now_detail": "New titles, progress made on another device",
 	"refresh_action": "Now",
-	"refreshing": "Refreshing…"
+	"refreshing": "Refreshing…",
+	"no_app_for_trailer": "No app on this device can play the trailer (YouTube is needed)"
 }

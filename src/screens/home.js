@@ -24,6 +24,8 @@ export function topbar(selected) {
 				else nav.push(screen);
 			},
 		})));
+	// Up from the page lands on its own tab, until another tab is visited
+	tabs._last = tabs.querySelector('[data-key="tab-' + (selected || 'home') + '"]');
 	const time = h('div', { class: 'clock' }, clock(new Date()));
 	const timer = setInterval(() => {
 		if (document.contains(time)) time.textContent = clock(new Date());

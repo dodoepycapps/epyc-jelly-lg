@@ -13,7 +13,7 @@ export const tv = {
 	uhd: true,
 };
 
-function luna(uri, params) {
+export function luna(uri, params) {
 	return new Promise(resolve => {
 		if (!window.PalmServiceBridge) return resolve(null);
 		const bridge = new window.PalmServiceBridge();

@@ -1,0 +1,4 @@
+{
+	"about_privacy": "L'application ne collecte rien pour son éditeur : aucune publicité, aucun traqueur, aucune statistique. Elle parle au serveur Jellyfin que tu choisis, et demande à YouTube si une bande-annonce en ligne existe toujours. Ta connexion et tes réglages restent sur cette TV. Politique complète :",
+	"no_app_for_trailer": "Aucune app de cette TV ne peut lire la bande-annonce (YouTube est nécessaire)"
+}

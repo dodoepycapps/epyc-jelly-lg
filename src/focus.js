@@ -43,6 +43,8 @@ export function setFocus(el, options) {
 	el.classList.add('focused');
 	const layer = layers.filter(l => l.node.contains(el)).pop();
 	if (layer && el.dataset.key) layer.lastKey = el.dataset.key;
+	const row = el.closest('[data-row]');
+	if (row && !(options && options.quiet)) row._last = el;
 	const pointer = !!(options && options.pointer);
 	if (!pointer) reveal(el);
 	if (el._focus) el._focus(pointer);
@@ -96,6 +98,8 @@ function neighbour(layer, dir) {
 	const loose = !!current.closest('[data-loose]');
 	const vertical = dir === KEY.UP || dir === KEY.DOWN;
 	const bounds = new Map();
+	// Up and down stay above or below the list they start from: the end of a wall of posters does not jump to the alphabet beside it
+	const own = vertical && box && rectOf(box);
 	let best = null, bestScore = Infinity;
 	candidates(layer).forEach(el => {
 		if (el === current) return;
@@ -104,6 +108,7 @@ function neighbour(layer, dir) {
 		// A focused card is a little larger than its place: let neighbours overlap a bit
 		if (ahead < -24) return;
 		if (dir === KEY.LEFT ? to.x >= from.x : dir === KEY.RIGHT ? to.x <= from.x : dir === KEY.UP ? to.y >= from.y : to.y <= from.y) return;
+		if (own && (to.x < own.l || to.x > own.r)) return;
 		const other = el.closest('[data-scroll]');
 		if (other && other !== box) {
 			if (!bounds.has(other)) bounds.set(other, rectOf(other));
@@ -124,8 +129,10 @@ function neighbour(layer, dir) {
 
 export function focusFirst(layer) {
 	const remembered = layer.lastKey && layer.node.querySelector('[data-key="' + layer.lastKey + '"]');
-	const el = remembered || layer.node.querySelector('[data-auto]') || candidates(layer)[0];
-	if (el) setFocus(el);
+	const chosen = remembered || layer.node.querySelector('[data-auto]');
+	const el = chosen || candidates(layer)[0];
+	// The first element taken by default, while a screen loads, is not a choice a row should remember
+	if (el) setFocus(el, chosen ? undefined : { quiet: true });
 	return el;
 }
 
@@ -173,7 +180,9 @@ function onKeyDown(event) {
 		if (!current || !layer.node.contains(current) || !visible(current)) return void focusFirst(layer);
 		if (current._arrow && current._arrow(code)) return;
 		arrive();
-		const next = neighbour(layer, code);
+		let next = neighbour(layer, code);
+		const row = next && (code === KEY.UP || code === KEY.DOWN) && next.closest('[data-row]');
+		if (row && row !== current.closest('[data-row]') && row._last && row.contains(row._last) && visible(row._last)) next = row._last;
 		if (next) setFocus(next);
 	} else if (code === KEY.OK) {
 		event.preventDefault();

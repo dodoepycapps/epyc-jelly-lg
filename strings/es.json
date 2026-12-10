@@ -492,5 +492,6 @@
 	"refresh_now": "Actualizar",
 	"refresh_now_detail": "Títulos nuevos, progreso en otro dispositivo",
 	"refresh_action": "Ahora",
-	"refreshing": "Actualizando…"
+	"refreshing": "Actualizando…",
+	"no_app_for_trailer": "Ninguna app de este dispositivo puede reproducir el tráiler (se necesita YouTube)"
 }
