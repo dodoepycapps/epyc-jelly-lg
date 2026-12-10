@@ -1,6 +1,6 @@
 {
 	"id": "app.epyc.jelly",
-	"version": "0.3.0",
+	"version": "1.0.0",
 	"vendor": "Dodo Epyc Apps",
 	"type": "web",
 	"main": "index.html",
