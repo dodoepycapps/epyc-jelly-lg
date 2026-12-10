@@ -10,3 +10,7 @@ Rien n'est envoyé sans l'accord du propriétaire. Les étapes marquées « Toi 
 6. Politique de confidentialité propre à LG : `PRIVACY.md` (4 langues), en ligne avec le dépôt à https://github.com/dodoepycapps/epyc-jelly-lg/blob/main/PRIVACY.md. C'est l'adresse à donner dans Seller Lounge.
 7. Toi : envoyer l'IPK, la fiche (`fiche-lg.md`) et les images. LG demande aussi des icônes dont la taille est indiquée dans Seller Lounge.
 8. LG contrôle (fonctions, contenu), accepte ou renvoie une liste de corrections. Chaque mise à jour est examinée.
+
+## Envoi
+
+- 10/12/2026 : 1.0.0 envoyée à LG (état « App Packaging Request »). Pays : tous ceux où le store est ouvert, sauf Chine continentale et Russie (fiche en russe exigée). Paquet 1920x1080 seulement : TV 4K, pas les TV Full HD. Testeurs LG en Corée : le serveur de démo ne doit pas bloquer leurs adresses.
