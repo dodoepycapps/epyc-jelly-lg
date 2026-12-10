@@ -4,7 +4,7 @@ Rien n'est envoyé sans l'accord du propriétaire. Les étapes marquées « Toi 
 
 1. Finir `auto-controle.md`, en particulier chez quelqu'un qui a une B1 ou une C1.
 2. Toi : créer le compte vendeur sur http://seller.lgappstv.com (distinct du compte développeur), choisir particulier ou entreprise, accepter les conditions. Vérifier à ce moment coût, documents, pays et limite d'âge : les pages publiques de LG ne les donnent pas.
-3. Toi : préparer un accès pour les testeurs de LG, avec un compte limité (jamais administrateur), disponible jour et nuit pendant l'examen. Le donner dans Seller Lounge seulement.
+3. Accès pour les testeurs de LG : le même que pour Google Play, l'utilisateur caché `demo` (pas administrateur) du serveur de démonstration. L'adresse et le mot de passe sont dans le fichier `compte-demo-public.txt` du dossier `demo-jellyfin` des outils, sur le PC : jamais dans ce dépôt. Toi : les recopier dans Seller Lounge seulement, avec la consigne en anglais « Enter the server address, Continue, then sign in with the user name and password (Quick Connect is not needed) ». Le serveur doit rester allumé pendant tout l'examen.
 4. Télécharger les modèles « UX scenario » et « self checklist », y recopier `ux-scenario.md` et les résultats réels.
 5. Rendre public le code source (GPL version 2) au plus tard le jour de l'envoi : dépôt `dodoepycapps/epyc-jelly-lg`, déjà affiché dans « À propos ».
 6. Politique de confidentialité propre à LG : `PRIVACY.md` (4 langues), en ligne avec le dépôt à https://github.com/dodoepycapps/epyc-jelly-lg/blob/main/PRIVACY.md. C'est l'adresse à donner dans Seller Lounge.
