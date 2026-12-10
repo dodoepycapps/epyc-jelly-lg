@@ -10,6 +10,7 @@ import { open, menu, play } from '../open.js';
 import { gridScreen } from './grid.js';
 import { hero } from './home.js';
 import { available, openTrailer } from '../trailers.js';
+import { stopped } from '../playback.js';
 
 export function detailsScreen(id) {
 	const back = backdrop();
@@ -108,6 +109,7 @@ export function detailsScreen(id) {
 	// Loaded again every time the screen is shown, so progress is fresh after playback
 	async function load() {
 		try {
+			await stopped();
 			it = await api.item(id);
 			if (seriesId()) {
 				const [all, following] = await Promise.all([api.seasons(seriesId()), isSeries() ? api.nextUpFor(id).catch(() => null) : null]);

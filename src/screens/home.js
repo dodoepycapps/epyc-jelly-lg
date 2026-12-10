@@ -7,6 +7,7 @@ import { pill, wide, poster, shelf, backdrop, facts, badgeRow } from '../ui.js';
 import { open, menu, supported, actions } from '../open.js';
 import { gridScreen, searchScreen } from './grid.js';
 import { profileScreen } from './profile.js';
+import { stopped } from '../playback.js';
 
 /** Libraries of the account, shared by the bar at the top of every screen. */
 const store = { views: [] };
@@ -68,6 +69,7 @@ export function homeScreen() {
 		if (loading) return;
 		loading = true;
 		try {
+			await stopped();
 			const [views, going, following] = await Promise.all([api.views(), api.resume().catch(() => []), api.nextUp().catch(() => [])]);
 			store.views = views.filter(supported);
 			const started = going.map(i => i.Id);

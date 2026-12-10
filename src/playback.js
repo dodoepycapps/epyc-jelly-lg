@@ -22,6 +22,10 @@ function preferredSubtitle(list) {
 const isText = s => (s.IsTextSubtitleStream !== undefined ? s.IsTextSubtitleStream : !/pgs|dvd|dvb|xsub/i.test(s.Codec || ''));
 
 /** `events`: ready(), failed(text), changed(), cues(list). */
+// Last /Stopped report: screens shown after the player wait for it, so the server already has the position they read
+let lastStop = Promise.resolve();
+export const stopped = () => Promise.race([lastStop, new Promise(r => setTimeout(r, 2000))]);
+
 export function playback(video, item, events) {
 	const p = {
 		item, source: null, sources: item.MediaSources || [], audio: null, subtitle: -1, transcoding: null, quality: settings.maxBitrate,
@@ -45,6 +49,7 @@ export function playback(video, item, events) {
 		clearInterval(reporting);
 		if (!session) return Promise.resolve();
 		const sent = api.report('/Stopped', body());
+		lastStop = sent;
 		if (p.transcoding) api.stopEncoding(session);
 		session = null;
 		return sent;
