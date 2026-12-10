@@ -14,7 +14,7 @@ const AUDIO = [['', t('server_s_choice')], ['fr', t('french')], ['en', t('englis
 const SUBTITLES = [['', t('server_s_choice')], ['off', t('off')], ['fr', t('french')], ['en', t('english')], ['es', t('spanish')], ['de', t('german')], ['it', t('italian')]];
 export const SIZES = [[0.036, t('small')], [0.046, t('medium')], [0.058, t('large')], [0.072, t('very_large')]];
 export const BACKGROUNDS = [['outline', t('none_outline')], ['dim', t('dark_background')], ['black', t('black_background')]];
-const SOURCE = 'https://github.com/DarKWooodY/epyc-jelly-lg';
+const SOURCE = 'https://github.com/dodoepycapps/epyc-jelly-lg';
 const PRIVACY = SOURCE + '/blob/main/PRIVACY.md';
 const ABOUT = [
 	[t('about_independent_title'), t('about_independent')], [t('about_licence_title'), t('about_licence') + '\n' + SOURCE], [t('about_privacy_title'), t('about_privacy') + '\n' + PRIVACY],
