@@ -23,7 +23,7 @@ LG exige des **résultats réels** dans son fichier (à télécharger sur https:
 | Serveur éteint, mauvaise adresse | **À essayer** | |
 | 4K HDR10, Dolby Vision, DTS, PGS | **À essayer** | |
 | Photos, diaporama | **À essayer** | |
-| TV webOS 6 (B1, C1) | Installée et essayée, tout fonctionne (dit le propriétaire, 10/12/2026) | C1 |
+| TV webOS 6 (B1, C1) | Version 0.2.0 installée et essayée, tout fonctionne (dit le propriétaire, 10/12/2026). 0.3.0 : simulateur webOS 6 seulement | C1 |
 | Veille puis réveil | **À essayer** | |
 | Bouton Bande-annonce YouTube (0.3.0) | Droit accordé par la TV et réponse de YouTube vus ; ouverture de YouTube **à essayer** sur un film qui a une bande-annonce en ligne | OLED42C5 |
 | Haut vers l'onglet de la page, rangées qui gardent leur affiche, Bas qui reste dans la bibliothèque (0.3.0) | Vu | OLED42C5 |

@@ -13,7 +13,7 @@ const store = { views: [] };
 
 /** Pill tab bar with the libraries, search and the profile button. */
 export function topbar(selected) {
-	const tabs = h('div', { class: 'tabs', 'data-row': '1' },
+	const tabs = h('div', { class: 'tabs', 'data-row': '1', 'data-keep': '1' },
 		pill(t('home'), { key: 'tab-home', prominent: !selected, click: () => nav.home() }),
 		store.views.map(view => pill(view.Name, {
 			key: 'tab-' + view.Id, prominent: selected === view.Id,
@@ -24,7 +24,7 @@ export function topbar(selected) {
 				else nav.push(screen);
 			},
 		})));
-	// Up from the page lands on its own tab, until another tab is visited
+	// Up from the page always lands on its own tab
 	tabs._last = tabs.querySelector('[data-key="tab-' + (selected || 'home') + '"]');
 	const time = h('div', { class: 'clock' }, clock(new Date()));
 	const timer = setInterval(() => {

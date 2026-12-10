@@ -44,7 +44,8 @@ export function setFocus(el, options) {
 	const layer = layers.filter(l => l.node.contains(el)).pop();
 	if (layer && el.dataset.key) layer.lastKey = el.dataset.key;
 	const row = el.closest('[data-row]');
-	if (row && !(options && options.quiet)) row._last = el;
+	// A row marked data-keep (the tabs) always gives back its own element
+	if (row && !row.dataset.keep && !(options && options.quiet)) row._last = el;
 	const pointer = !!(options && options.pointer);
 	if (!pointer) reveal(el);
 	if (el._focus) el._focus(pointer);
