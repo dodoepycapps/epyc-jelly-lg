@@ -23,7 +23,7 @@ LG exige des **résultats réels** dans son fichier (à télécharger sur https:
 | Serveur éteint, mauvaise adresse | **À essayer** | |
 | 4K HDR10, Dolby Vision, DTS, PGS | **À essayer** | |
 | Photos, diaporama | **À essayer** | |
-| TV webOS 6 (B1, C1) | **À essayer** | |
+| TV webOS 6 (B1, C1) | Installée et essayée, tout fonctionne (dit le propriétaire, 10/12/2026) | C1 |
 | Veille puis réveil | **À essayer** | |
 
 ## Secrets dans le code
