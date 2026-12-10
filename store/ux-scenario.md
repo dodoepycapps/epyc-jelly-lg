@@ -1,6 +1,6 @@
-# UX scenario (to copy into LG's template, downloaded from Seller Lounge)
+# UX scenario (sent to LG as store/ux-scenario.pdf)
 
-App: EPYC Jelly 0.2.0 (app.epyc.jelly). Web app, 1920x1080, webOS TV 6.0 and later.
+App: EPYC Jelly 1.0.0 (app.epyc.jelly). Web app, 1920x1080, webOS TV 6.0 and later.
 
 EPYC Jelly is a client for a Jellyfin media server that the user runs. It has no content of its own, no purchase, no advertising, no account with the developer.
 
@@ -14,7 +14,7 @@ Server address, user name and sign-in for LG: entered in Seller Lounge only, nev
 2. Home. Tab bar (Home, one tab per library, search, profile) and shelves: Continue watching, Next up, Recently added. The highlighted title is presented at the top.
 3. Library. Poster wall, sort, filter and genre panels, letters on the right.
 4. Search. Opens the keyboard of the TV; results appear while typing.
-5. Title page. Play or Resume, From the beginning, Watched, Favourite, File details; seasons and episodes; cast; similar titles.
+5. Title page. Play or Resume, From the beginning, Trailer (opens the YouTube app of the TV, shown only when the server lists a YouTube trailer that still exists), Watched, Favourite, File details; seasons and episodes; cast; similar titles.
 6. Player. Seek bar, pause, -10 s, +30 s, audio, subtitles, quality, speed, chapters, information; skip intro; next episode.
 7. Photos. One by one, or slideshow.
 8. Profile. Preferences, about, sign out.

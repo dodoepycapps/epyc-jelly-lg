@@ -38,3 +38,11 @@ LG signale les mots comme « password » ou « token ». Ici ce sont le champ de
 - `application.launcher`, pour ouvrir une bande-annonce dans l'app YouTube de la TV.
 
 Rien d'autre.
+
+## Liste de LG dans Seller Lounge (version 5.0, 53 lignes)
+
+LG n'enregistre la liste que si chaque ligne a une réponse (Pass ou N/A) : pas de brouillon partiel.
+
+- N/A (sans objet) : 4 publicité, 16 fichier saisi au clavier, 18 conditions, 19 inscription, 23 contrôle adulte, 24-25 paiement, 32 touches de couleur, 34-35 télécommande unique, 52 DRM.
+- Pass (vu sur la 42C5) : 1, 2, 5, 6, 7, 10, 11, 20, 22, 26, 31, 33, 37, 43, 45, 48.
+- À essayer avant de répondre : 3 redémarrage, 8 scintillement, 9 plein écran, 12 touche EXIT, 13 blocage, 14 arrêt anormal, 15 et 17 clavier de la TV, 21 déconnexion, 27-30 Magic Remote (pointeur, OK, molette), 36 HOME, 38 EXIT, 39 LIVE, 40 chiffres et autres touches, 41 changement de langue, 42 son, 44 plein écran/original, 46 relecture après la fin, 47 direct (N/A si pas de TV en direct), 49 reprise, 50 résolutions SD/HD/UHD, 51 codecs, 53 après réinitialisation.

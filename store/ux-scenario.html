@@ -1,0 +1,54 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>EPYC Jelly 1.0.0 - UX scenario</title>
+<style>
+	@page { size: A4 landscape; margin: 14mm; }
+	body { font: 11pt/1.4 "Segoe UI", Arial, sans-serif; color: #111; }
+	h1 { font-size: 20pt; margin: 0 0 4mm; }
+	h2 { font-size: 14pt; margin: 6mm 0 2mm; border-bottom: 1px solid #ccc; }
+	.page { page-break-after: always; }
+	.shot { display: flex; gap: 8mm; align-items: flex-start; }
+	.shot img { width: 165mm; border: 1px solid #999; }
+	.shot div { flex: 1; }
+	table { border-collapse: collapse; }
+	td, th { border: 1px solid #bbb; padding: 1.5mm 3mm; text-align: left; vertical-align: top; }
+	ol li { margin-bottom: 1.5mm; }
+</style>
+</head>
+<body>
+<div class="page">
+<h1>EPYC Jelly 1.0.0 - UX scenario</h1>
+<p>App ID app.epyc.jelly. Web app, 1920x1080, webOS TV 6.0 (2021) and later. Seller: Dodo Epyc Apps.</p>
+<p>EPYC Jelly is a client for a Jellyfin media server that the user runs at home. It has no content of its own, no purchase, no advertising and no account with the developer. The test server, user name and password are given in the Test Account field of Seller Lounge.</p>
+<h2>Flow</h2>
+<ol>
+	<li><b>Sign-in.</b> Type the address of the server, OK on "Continue". Then either approve the Quick Connect code from another device, or type the user name and password given in the Test Account field.</li>
+	<li><b>Home.</b> Tab bar (Home, one tab per library, Search, Profile) and shelves: Continue watching, Next up, Recently added. The highlighted title is presented at the top.</li>
+	<li><b>Library.</b> Poster wall, sort, filter and genre panels, letters on the right.</li>
+	<li><b>Search.</b> Opens the keyboard of the TV; results appear while typing.</li>
+	<li><b>Title page.</b> Play or Resume, From the beginning, Trailer (opens the YouTube app of the TV; shown only when the server lists a YouTube trailer that still exists), Watched, Favourite, File details; seasons and episodes; cast; similar titles.</li>
+	<li><b>Player.</b> Seek bar, pause, -10 s, +30 s, audio, subtitles, quality, speed, chapters, information; skip intro; next episode.</li>
+	<li><b>Photos.</b> One by one, or slideshow.</li>
+	<li><b>Profile.</b> Preferences, About (version, licence, privacy policy), Sign out.</li>
+</ol>
+<h2>Keys</h2>
+<table>
+	<tr><th>Key</th><th>Action</th></tr>
+	<tr><td>Arrows</td><td>Move the focus</td></tr>
+	<tr><td>OK</td><td>Choose; held on a title: its options</td></tr>
+	<tr><td>Back</td><td>Close the panel, then the previous screen; on Home or Sign-in: the home screen of the TV</td></tr>
+	<tr><td>Play, Pause, Stop, Rewind, Fast forward</td><td>Player</td></tr>
+	<tr><td>Magic Remote pointer</td><td>Every element that the arrows reach</td></tr>
+</table>
+<p>Player with the controls hidden: Left -10 s, Right +30 s, Up or Down shows them, OK pauses.</p>
+<h2>Interruptions</h2>
+<p>When the app goes to the background the video is paused. Progress is reported to the server every 10 seconds, on pause and on stop.</p>
+</div>
+<div class="page"><h2>2. Home</h2><div class="shot"><img src="captures/en/1-accueil.png" alt=""><div>Tabs at the top; shelves below. Up from a shelf returns to the tab bar; Down goes to the next shelf and remembers the last title used in each shelf.</div></div></div>
+<div class="page"><h2>3. Library</h2><div class="shot"><img src="captures/en/2-films.png" alt=""><div>Poster wall of a library. OK opens the title page.</div></div></div>
+<div class="page"><h2>5. Title page (film)</h2><div class="shot"><img src="captures/en/3-film.png" alt=""><div>Play starts the player. Back returns to the previous screen.</div></div></div>
+<div><h2>5. Title page (series)</h2><div class="shot"><img src="captures/en/4-serie.png" alt=""><div>Seasons, then episodes. OK on an episode plays it.</div></div></div>
+</body>
+</html>
