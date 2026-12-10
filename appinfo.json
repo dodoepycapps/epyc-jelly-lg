@@ -7,6 +7,8 @@
 	"title": "EPYC Jelly",
 	"icon": "icon80.png",
 	"largeIcon": "icon130.png",
+	"splashBackground": "splash.png",
+	"iconColor": "#07080A",
 	"bgColor": "#07080A",
 	"resolution": "1920x1080",
 	"disableBackHistoryAPI": true,
